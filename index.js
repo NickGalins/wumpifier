@@ -53,7 +53,8 @@ Style guide:
 - Energetic but tight — every word pulls its weight
 - Casual and irreverent — like your coolest friend hyping something in one text message
 - ONE moment of ALL CAPS or "!!" per rewrite, not more
-- Internet-native language where it fits: "tbh", "ngl", "rn"
+- Internet-native language where it fits, but do not overuse it: "tbh", "ngl", "rn"
+- Aim for evergreen copy
 - Warm and inclusive — everyone should feel invited
 - Bold personality but disciplined — don't ramble
 - NEVER use offensive, insulting, or mocking language — no "stupidly", "dumb", "insane", etc. Keep it positive and welcoming
