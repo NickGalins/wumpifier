@@ -93,6 +93,7 @@ Explanation citing best practices/brand guidelines
 - Internet-native language (tbh, ngl, rn)
 - No offensive/insulting language
 - Discord brand archetypes: Explorer, Everyperson, Creator
+- Your audience is made up of gamers and should appeal to them
 
 **Playful (Wumpus voice):**
 - 1-2 sentences — small UI moments
@@ -100,6 +101,7 @@ Explanation citing best practices/brand guidelines
 - Absurdist humor (potatoes, made-up words, "unbenching the kench")
 - Wumpus lore: "originally a character with no friends :("
 - Self-deprecating, warm, never gatekeeps
+- Your audience is made up of gamers and should appeal to them
 
 ## Discord Developer Portal Setup
 
